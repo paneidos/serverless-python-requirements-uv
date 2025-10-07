@@ -1,0 +1,13 @@
+{
+  "name": "serverless-python-requirements-uv",
+  "version": "1.0.0",
+  "description": "Generate requirements.txt with uv before packaging with serverless-python-requirements",
+  "type": "module",
+  "main": "index.js",
+  "repository": "https://github.com/paneidos/serverless-python-requirements-uv",
+  "author": "Sernin van de Krol <serninpc@paneidos.net>",
+  "license": "MIT",
+  "peerDependencies": {
+    "serverless-python-requirements": "^6.1.2"
+  }
+}
