@@ -197,6 +197,7 @@ describe('convertUvLockToRequirements', () => {
         expect(spawn).toHaveBeenCalledWith('uv', [
             'export',
             '--no-dev',
+            '--no-emit-project',
             '--output-file',
             'requirements.txt',
         ])

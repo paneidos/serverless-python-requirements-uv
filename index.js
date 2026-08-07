@@ -48,7 +48,7 @@ export default class ServerlessPythonRequirementsUv {
     convertUvLockToRequirements() {
         const uvBin = this.uvBin
         return new Promise((resolve, reject) => {
-            const process = spawn(uvBin, ['export', '--no-dev', '--output-file', 'requirements.txt'])
+            const process = spawn(uvBin, ['export', '--no-dev', '--no-emit-project', '--output-file', 'requirements.txt'])
 
             let stderr = ''
             process.stderr.on('data', data => { stderr += data.toString() })
