@@ -1,6 +1,6 @@
 {
   "name": "serverless-python-requirements-uv",
-  "version": "1.1.1",
+  "version": "1.2.0",
   "description": "Generate requirements.txt with uv before packaging with serverless-python-requirements",
   "type": "module",
   "main": "index.js",
