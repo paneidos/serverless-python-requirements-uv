@@ -39,3 +39,29 @@ touch uv.lock
 This will update the timestamp of the `uv.lock` file, causing the plugin to regenerate the `requirements.txt` file
 the next time you deploy or package your service.
 
+The plugin regenerates the file by running:
+
+```bash
+uv export --no-dev --no-emit-project --output-file requirements.txt
+```
+
+`--no-dev` leaves your development dependencies out of the deployment package, and `--no-emit-project` omits your own
+project from the output, since `serverless-python-requirements` only needs to install third-party packages.
+
+## Configuration
+
+All options live under `custom.pythonRequirements` in your `serverless.yml` — the same block
+`serverless-python-requirements` reads, so both plugins can be configured in one place.
+
+| Option   | Default | Description                       |
+|----------|---------|-----------------------------------|
+| `uvPath` | `uv`    | Path to the `uv` binary to invoke |
+
+Set `uvPath` when `uv` is not on your `PATH`, or when you need to pin a specific installation:
+
+```yaml
+custom:
+    pythonRequirements:
+        uvPath: /opt/homebrew/bin/uv
+```
+
