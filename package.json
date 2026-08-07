@@ -7,8 +7,14 @@
   "repository": "https://github.com/paneidos/serverless-python-requirements-uv",
   "author": "Sernin van de Krol <serninpc@paneidos.net>",
   "license": "MIT",
-  "keywords": ["serverless", "aws", "serverless-framework", "python", "uv"],
-  "packageManager": "yarn@1.22.22",
+  "keywords": [
+    "serverless",
+    "aws",
+    "serverless-framework",
+    "python",
+    "uv"
+  ],
+  "packageManager": "yarn@4.18.0",
   "scripts": {
     "build": "echo \"no build step\"",
     "test": "vitest run"
