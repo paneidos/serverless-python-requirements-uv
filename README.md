@@ -42,11 +42,14 @@ the next time you deploy or package your service.
 The plugin regenerates the file by running:
 
 ```bash
-uv export --no-dev --no-emit-project --output-file requirements.txt
+uv export --no-dev --no-emit-project --no-emit-workspace --output-file requirements.txt
 ```
 
-`--no-dev` leaves your development dependencies out of the deployment package, and `--no-emit-project` omits your own
-project from the output, since `serverless-python-requirements` only needs to install third-party packages.
+`--no-dev` leaves your development dependencies out of the deployment package. `--no-emit-project` omits your own
+project from the output and `--no-emit-workspace` omits any sibling workspace members, since
+`serverless-python-requirements` only needs to install third-party packages. These entries would
+normally be exported when using uv workspaces and cause pip to refuse the requirements.txt due
+to mixing dependencies with and without hashes.
 
 ## Configuration
 

@@ -198,6 +198,7 @@ describe('convertUvLockToRequirements', () => {
             'export',
             '--no-dev',
             '--no-emit-project',
+            '--no-emit-workspace',
             '--output-file',
             'requirements.txt',
         ])
