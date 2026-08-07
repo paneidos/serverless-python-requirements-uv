@@ -7,6 +7,7 @@
   "repository": "https://github.com/paneidos/serverless-python-requirements-uv",
   "author": "Sernin van de Krol <serninpc@paneidos.net>",
   "license": "MIT",
+  "keywords": ["serverless", "aws", "serverless-framework", "python", "uv"],
   "peerDependencies": {
     "serverless-python-requirements": "^6.1.2"
   }
