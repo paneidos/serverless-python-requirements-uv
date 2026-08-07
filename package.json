@@ -8,7 +8,15 @@
   "author": "Sernin van de Krol <serninpc@paneidos.net>",
   "license": "MIT",
   "keywords": ["serverless", "aws", "serverless-framework", "python", "uv"],
+  "packageManager": "yarn@1.22.22",
+  "scripts": {
+    "build": "echo \"no build step\"",
+    "test": "vitest run"
+  },
   "peerDependencies": {
     "serverless-python-requirements": "^6.1.2"
+  },
+  "devDependencies": {
+    "vitest": "^3.2.4"
   }
 }
