@@ -3,4 +3,3 @@ node_modules
 # Ignore yarn for local development
 .yarn
 .yarnrc.yml
-yarn.lock
