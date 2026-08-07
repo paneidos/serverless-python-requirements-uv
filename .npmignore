@@ -1,3 +1,7 @@
 .idea/
 index.test.js
 coverage/
+.yarn/
+.pnp.cjs
+.pnp.loader.mjs
+.github
